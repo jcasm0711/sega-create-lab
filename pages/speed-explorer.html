@@ -1,1 +1,214 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speed Explorer | SEGA CREATE LAB</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #07152e;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 22px 8%;
+  border-bottom: 2px solid #0879e8;
+}
+
+.logo {
+  color: #39a9ff;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.tag {
+  color: #39a9ff;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 70px);
+  margin: 12px 0;
+  line-height: 1.1;
+}
+
+.subtitle {
+  color: #a8c7ed;
+  font-size: 18px;
+}
+
+.character {
+  margin: 35px 0;
+  padding: 35px;
+  border: 1px solid #168cff;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #102d59, #10172e);
+}
+
+.character-icon {
+  font-size: 90px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #54b7ff;
+  margin: 30px 0 12px;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.info div {
+  background: #10264a;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.info strong {
+  color: #54b7ff;
+  display: block;
+}
+
+.ability {
+  display: inline-block;
+  margin: 7px;
+  padding: 9px 15px;
+  background: #123e76;
+  border-radius: 20px;
+  color: #bde4ff;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 22px;
+  background: #0879e8;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.back:hover {
+  background: #36a5ff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #8ca9cb;
+  border-top: 1px solid #203b60;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 40px 18px;
+  }
+
+  .character {
+    padding: 22px;
+  }
+
+  .info {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SEGA CREATE LAB</div>
+</header>
+
+<main>
+  <div class="tag">CHARACTER DATABASE / 001</div>
+  <h1>SPEED EXPLORER</h1>
+  <p class="subtitle">The fearless traveler of the digital world.</p>
+
+  <section class="character">
+    <div class="character-icon">🦔</div>
+    <h2>Character Profile</h2>
+    <p>
+      Speed Explorer is an energetic and curious adventurer
+      who travels across mysterious digital worlds.
+      Always ready for a new challenge, this character
+      believes every journey is an opportunity to discover
+      something extraordinary.
+    </p>
+
+    <div class="info">
+      <div>
+        <strong>Character Type</strong>
+        Original Game Character
+      </div>
+      <div>
+        <strong>Personality</strong>
+        Brave, curious, optimistic
+      </div>
+      <div>
+        <strong>Affiliation</strong>
+        Neon Adventure World
+      </div>
+      <div>
+        <strong>Role</strong>
+        Explorer and speed specialist
+      </div>
+    </div>
+
+    <h2>Special Abilities</h2>
+    <span class="ability">Hyper Speed</span>
+    <span class="ability">Energy Dash</span>
+    <span class="ability">Dimension Jump</span>
+
+    <h2>Visual Design</h2>
+    <p>
+      A small hedgehog-inspired adventurer with a futuristic
+      outfit, bright blue energy effects, and a confident
+      expression. The design combines retro arcade aesthetics
+      with a modern digital fantasy atmosphere.
+    </p>
+
+    <h2>World Background</h2>
+    <p>
+      Neon Adventure World is a mysterious universe filled
+      with glowing cities, floating platforms, and hidden
+      energy portals. Speed Explorer travels through this
+      world to uncover its secrets.
+    </p>
+  </section>
+
+  <a class="back" href="../index.html">← BACK TO HOME</a>
+</main>
+
+<footer>
+  SEGA CREATE LAB — IMAGINE. CREATE. PLAY.
+</footer>
+
+</body>
+</html>
+
