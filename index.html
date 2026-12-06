@@ -1,1 +1,260 @@
 
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEGA CREATE LAB</title>
+<style>
+:root {
+  --blue: #0877ee;
+  --navy: #07132e;
+  --cyan: #36e6f5;
+  --white: #f5f8ff;
+  --pink: #ff5ca8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  background: var(--navy);
+  color: var(--white);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #091b3d;
+  border-bottom: 2px solid var(--blue);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  color: var(--cyan);
+  letter-spacing: 2px;
+}
+nav { display: flex; gap: 22px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover { color: var(--cyan); }
+.hero {
+  min-height: 570px;
+  padding: 100px 8%;
+  text-align: center;
+  background:
+    radial-gradient(circle at center, #123c79 0%, #07132e 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "★   ✦   ★   ✦   ★";
+  position: absolute;
+  top: 35px;
+  color: #36e6f5;
+  letter-spacing: 25px;
+  opacity: .4;
+}
+.tag {
+  color: var(--cyan);
+  letter-spacing: 5px;
+  font-size: 13px;
+}
+h1 {
+  font-size: clamp(45px, 9vw, 90px);
+  margin: 22px 0;
+  color: white;
+  text-shadow: 5px 5px 0 var(--blue);
+}
+.hero p {
+  max-width: 620px;
+  line-height: 1.9;
+  color: #c5d8f5;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid var(--cyan);
+  transition: .2s;
+}
+.btn:hover {
+  background: var(--cyan);
+  color: var(--navy);
+  transform: translateY(-4px);
+}
+section { padding: 80px 8%; }
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+.subtitle {
+  text-align: center;
+  color: #8eaed8;
+  margin-bottom: 45px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+.card {
+  padding: 28px;
+  background: #10264b;
+  border: 1px solid #24518c;
+  transition: .25s;
+}
+.card:hover {
+  transform: translateY(-7px);
+  border-color: var(--cyan);
+}
+.card .emoji { font-size: 48px; }
+.card h3 { color: var(--cyan); }
+.card p {
+  color: #b5c8e4;
+  line-height: 1.8;
+  font-size: 14px;
+}
+.label {
+  display: inline-block;
+  color: var(--pink);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+.feature {
+  background: #0b1d3a;
+}
+.about {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  line-height: 2;
+  color: #c5d8f5;
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  background: #050d20;
+  color: #7792b9;
+  font-size: 12px;
+}
+@media(max-width:650px) {
+  header { padding: 16px 5%; flex-wrap: wrap; gap: 14px; }
+  nav { gap: 13px; flex-wrap: wrap; }
+  nav a { font-size: 12px; }
+  section { padding: 60px 6%; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SEGA CREATE LAB</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#characters">CHARACTERS</a>
+    <a href="#games">GAME LAB</a>
+    <a href="#world">WORLD</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">WELCOME TO THE CREATIVE UNIVERSE</div>
+  <h1>CREATE YOUR<br>OWN GAME WORLD.</h1>
+  <p>
+    從角色創作到遊戲世界觀，讓每一個想像都成為可能。
+    這裡是結合復古遊戲文化與創意發想的實驗室。
+  </p>
+  <a class="btn" href="#characters">EXPLORE THE LAB →</a>
+</section>
+
+<section id="characters">
+  <h2 class="section-title">CHARACTER LAB</h2>
+  <p class="subtitle">每個角色，都有自己的故事。</p>
+  <div class="grid">
+    <article class="card">
+      <div class="emoji">🦔</div>
+      <span class="label">SPEED TYPE</span>
+      <h3>Speed Explorer</h3>
+      <p>以速度與冒險為核心的角色概念，探索充滿挑戰的世界。</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🤖</div>
+      <span class="label">TECH TYPE</span>
+      <h3>Cyber Guardian</h3>
+      <p>擁有科技能力的守護者，負責維護數位世界的秩序。</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🐉</div>
+      <span class="label">FANTASY TYPE</span>
+      <h3>Dream Dragon</h3>
+      <p>來自幻想世界的神秘生物，擁有探索未知的力量。</p>
+    </article>
+  </div>
+</section>
+
+<section class="feature" id="games">
+  <h2 class="section-title">GAME LAB</h2>
+  <p class="subtitle">不只是玩遊戲，也創造遊戲。</p>
+  <div class="grid">
+    <article class="card">
+      <div class="emoji">🎮</div>
+      <h3>GAME CONCEPT</h3>
+      <p>從遊戲類型、故事背景到玩法機制，發展全新企劃。</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🕹️</div>
+      <h3>ARCADE DESIGN</h3>
+      <p>重新探索街機文化，打造充滿復古魅力的遊戲體驗。</p>
+    </article>
+    <article class="card">
+      <div class="emoji">💡</div>
+      <h3>IDEA FACTORY</h3>
+      <p>將靈感轉化為可以持續發展的創意提案。</p>
+    </article>
+  </div>
+</section>
+
+<section id="world">
+  <h2 class="section-title">WORLD BUILDING</h2>
+  <p class="subtitle">創造角色，也創造屬於他們的世界。</p>
+  <div class="about">
+    每個遊戲都有獨特的世界觀。
+    從地圖、故事、角色關係到不同陣營，
+    讓創意不只停留在想像，而是形成完整的宇宙。
+  </div>
+</section>
+
+<section class="feature" id="about">
+  <h2 class="section-title">ABOUT THE LAB</h2>
+  <p class="about">
+    SEGA CREATE LAB 是一個以復古遊戲文化為靈感的創意企劃平台。
+    透過 AI 輔助與系統化的創作規則，
+    持續探索角色設計、遊戲企劃與數位內容的可能性。
+  </p>
+</section>
+</main>
+
+<footer>
+  <p>SEGA CREATE LAB · CREATIVE PROJECT</p>
+  <p>Independent fan-inspired concept project. Not affiliated with SEGA.</p>
+</footer>
+</body>
+</html>
